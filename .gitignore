@@ -1,0 +1,9 @@
+.env
+*.session
+*.session-journal
+output/
+__pycache__/
+*.pyc
+*.xlsx
+*.log
+.checkpoint_*
